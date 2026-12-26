@@ -1,0 +1,28 @@
+{
+ "updated_at": "2026-12-26T23:25:26.308278+00:00",
+ "total_jobs": 15462,
+ "sources_ok": 18,
+ "sources_failed": 0,
+ "by_source": {
+  "shine": 7903,
+  "naukri_sitemap": 3179,
+  "internshala": 1338,
+  "weworkremotely": 968,
+  "linkedin": 581,
+  "wellfound": 520,
+  "arbeitnow": 309,
+  "ats:greenhouse": 178,
+  "himalayas": 150,
+  "ats:ashby": 114,
+  "remoteok": 96,
+  "ats:smartrecruiters": 47,
+  "hn_hiring": 44,
+  "ats:lever": 30,
+  "remotive": 5
+ },
+ "enriched": 0,
+ "tiers": {
+  "tier1": 13240,
+  "tier2": 2222
+ }
+}

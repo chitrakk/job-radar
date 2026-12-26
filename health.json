@@ -1,0 +1,164 @@
+[
+ {
+  "source": "ats:greenhouse",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 6592,
+  "error": "",
+  "duration_ms": 13220,
+  "checked_at": "2026-12-26T23:15:44.201879Z"
+ },
+ {
+  "source": "ats:lever",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 478,
+  "error": "",
+  "duration_ms": 18969,
+  "checked_at": "2026-12-26T23:15:49.951032Z"
+ },
+ {
+  "source": "ats:ashby",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 2200,
+  "error": "",
+  "duration_ms": 8976,
+  "checked_at": "2026-12-26T23:15:39.958155Z"
+ },
+ {
+  "source": "ats:workable",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 0,
+  "error": "",
+  "duration_ms": 0,
+  "checked_at": "2026-12-26T23:15:30.981581Z"
+ },
+ {
+  "source": "ats:smartrecruiters",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 100,
+  "error": "",
+  "duration_ms": 700,
+  "checked_at": "2026-12-26T23:15:31.681945Z"
+ },
+ {
+  "source": "ats:recruitee",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 0,
+  "error": "",
+  "duration_ms": 0,
+  "checked_at": "2026-12-26T23:15:30.981600Z"
+ },
+ {
+  "source": "hn_hiring",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 205,
+  "error": "",
+  "duration_ms": 3636,
+  "checked_at": "2026-12-26T23:15:34.618150Z"
+ },
+ {
+  "source": "naukri_sitemap",
+  "tier": "tier2",
+  "ok": true,
+  "jobs_found": 32029,
+  "error": "",
+  "duration_ms": 24440,
+  "checked_at": "2026-12-26T23:15:55.460621Z"
+ },
+ {
+  "source": "remoteok",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 100,
+  "error": "",
+  "duration_ms": 706,
+  "checked_at": "2026-12-26T23:15:31.726676Z"
+ },
+ {
+  "source": "arbeitnow",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 600,
+  "error": "",
+  "duration_ms": 1340,
+  "checked_at": "2026-12-26T23:15:32.360896Z"
+ },
+ {
+  "source": "himalayas",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 20,
+  "error": "",
+  "duration_ms": 161,
+  "checked_at": "2026-12-26T23:15:31.181827Z"
+ },
+ {
+  "source": "weworkremotely",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 100,
+  "error": "",
+  "duration_ms": 152,
+  "checked_at": "2026-12-26T23:15:31.173156Z"
+ },
+ {
+  "source": "adzuna",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 0,
+  "error": "",
+  "duration_ms": 0,
+  "checked_at": "2026-12-26T23:15:55.461009Z"
+ },
+ {
+  "source": "shine",
+  "tier": "tier2",
+  "ok": true,
+  "jobs_found": 4480,
+  "error": "",
+  "duration_ms": 331900,
+  "checked_at": "2026-12-26T23:17:07.580545Z"
+ },
+ {
+  "source": "internshala",
+  "tier": "tier2",
+  "ok": true,
+  "jobs_found": 8672,
+  "error": "",
+  "duration_ms": 447565,
+  "checked_at": "2026-12-26T23:17:30.849392Z"
+ },
+ {
+  "source": "wellfound",
+  "tier": "tier2",
+  "ok": true,
+  "jobs_found": 828,
+  "error": "",
+  "duration_ms": 157525,
+  "checked_at": "2026-12-26T23:16:29.776190Z"
+ },
+ {
+  "source": "linkedin",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 270,
+  "error": "",
+  "duration_ms": 90723,
+  "checked_at": "2026-12-26T23:16:16.017213Z"
+ },
+ {
+  "source": "remotive",
+  "tier": "tier1",
+  "ok": true,
+  "jobs_found": 77,
+  "error": "",
+  "duration_ms": 26206,
+  "checked_at": "2026-12-26T23:16:00.500759Z"
+ }
+]
